@@ -28,6 +28,7 @@ export function Footer() {
               <li><Link href="/support/">Support &amp; FAQ</Link></li>
               <li><Link href="/contact/">Get connected</Link></li>
               <li><a href={waLink()}>WhatsApp</a></li>
+              <li><Link href="/privacy/">Privacy policy</Link></li>
             </ul>
           </div>
           <div>
