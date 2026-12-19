@@ -22,7 +22,7 @@ export default function Privacy() {
         <p>To provide internet service we hold your name, phone and WhatsApp number, address, and package. We may also hold your email address if you give it, and your CNIC where you choose to provide it. We keep invoices, payments and receipts, support tickets, and any payment screenshots you send us.</p>
 
         <h2>Connection records</h2>
-        <p>To run your connection we record technical details: your PPPoE username, the IP address assigned to you, your device&apos;s MAC address, connection times, and how much data you use. We use these to keep the service working, fix faults, bill correctly and meet legal requirements.</p>
+        <p>To run your connection we record technical details: your PPPoE username, the IP address and port range assigned to you and when, your device&apos;s MAC address, connection times, and how much data you use. We use these to keep the service working, fix faults, bill correctly and meet legal requirements.</p>
 
         <h2>Messages we send you</h2>
         <p>We send service messages by SMS, WhatsApp and email, such as payment received, bills, expiry reminders and support updates. WhatsApp messages are sent through Meta&apos;s WhatsApp Business Platform, so your phone number and the message content are processed by Meta under its own terms. You can reply STOP to stop offers and promotions. Payment and account messages will still be sent.</p>
