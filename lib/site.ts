@@ -4,7 +4,7 @@ export const site = {
   name: "Indus Broadband",
   legalName: "Indus Broadband (Pvt) Ltd",
   url: "https://indusbroadband.com.pk",
-  email: "info@indusbroadband.pk",
+  email: "info@indusbroadband.com.pk",
   address: "2nd Floor, Plaza No. 58, CC1, Sector T, DHA Phase 8, Lahore, Pakistan",
   whatsapp: { display: "+92 339 4638700", e164: "923394638700" },
   helplines: ["0339 4638700", "0331 4477397", "0332 4477397", "0335 4477397"],
